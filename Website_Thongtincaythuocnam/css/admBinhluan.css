@@ -1,0 +1,143 @@
+﻿
+
+
+    /* Container tổng */
+.formadm {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Khối trở về */
+#return {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Nút "Trở về" */
+.btn-return {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #007b5e;
+    border-radius: 30px;
+    color: #007b5e;
+    background-color: transparent;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-return:hover {
+    background-color: #007b5e;
+    color: white;
+    text-decoration: none;
+}
+
+/* Tiêu đề */
+.form-container h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    border-left: 6px solid #007b5e;
+    padding-left: 10px;
+}
+
+/* Bảng GridView */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+table th, table td {
+    border: 1px solid #ccc;
+    padding: 10px 12px;
+    text-align: center;
+}
+
+table th {
+    background-color: #007b5e;
+    color: white;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #eef3f3;
+}
+
+/* Nút xoá trong bảng */
+table input[type="submit"], table input[type="button"] {
+    padding: 6px 12px;
+    background-color: #d9534f;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+table input[type="submit"]:hover {
+    background-color: #c9302c;
+}
+
+/* Responsive đơn giản */
+@media screen and (max-width: 768px) {
+    .formadm {
+        width: 95%;
+        padding: 15px;
+    }
+
+    table, table thead, table tbody, table th, table td, table tr {
+        display: block;
+    }
+
+    table thead {
+        display: none;
+    }
+
+    table tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        padding: 10px;
+        background: #fff;
+    }
+
+    table td {
+        text-align: right;
+        padding-left: 50%;
+        position: relative;
+    }
+
+    table td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        width: 45%;
+        padding-right: 10px;
+        font-weight: bold;
+        text-align: left;
+    }
+}
+
+
+/* Tiêu đề */
+.header {
+    background-color: #007b5e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}

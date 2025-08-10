@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 8.5" name="Website_Thongtincaythuocnam">
+  <DataContextMoniker Name="/Website_ThongtincaythuocnamDataContext" />
+  <nestedChildShapes>
+    <classShape Id="6e95d786-2549-496d-8015-aa208a4e5e81" absoluteBounds="4.375, 1.125, 2, 2.3478011067708335">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/THUOC" />
+      <nestedChildShapes>
+        <elementListCompartment Id="23e1913b-056e-43b0-8465-a252b4f2c4c0" absoluteBounds="4.39, 1.585, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="f0c5aab2-fd14-473b-b89e-3da1ddba2769" absoluteBounds="3.375, 1.375, 2, 1.9631982421875">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/TAIKHOAN" />
+      <nestedChildShapes>
+        <elementListCompartment Id="79f028ed-4eb7-4174-b31f-3c5161975294" absoluteBounds="3.39, 1.835, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d51ff880-0cd5-42ad-a713-ca93bfb0b116" absoluteBounds="3.75, 1, 2, 2.5401025390625">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/PHANLOAI" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a2c1d0b0-f047-4c7a-896b-f9c8ff14b392" absoluteBounds="3.765, 1.46, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(4.75 : 3.5401025390625); (4.75 : 3.7901025390625); (4.97916666666667 : 3.7901025390625 : JumpStart); (5.14583333333333 : 3.7901025390625 : JumpEnd); (5.375 : 3.7901025390625); (5.375 : 3.47280110677083)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/Website_ThongtincaythuocnamDataContext/PHANLOAI/PHANLOAI_THUOC" />
+      <nodes>
+        <classShapeMoniker Id="d51ff880-0cd5-42ad-a713-ca93bfb0b116" />
+        <classShapeMoniker Id="6e95d786-2549-496d-8015-aa208a4e5e81" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="60e2a28b-3fec-4989-afd3-f1f09e1b9d7e" absoluteBounds="4, 0.5, 2, 1.3862939453125">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/HDSD" />
+      <nestedChildShapes>
+        <elementListCompartment Id="371fda5d-c456-4b0d-8fc1-23a2f62344b6" absoluteBounds="4.015, 0.96, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="c8628ea2-c0f8-4d70-b6e1-ca9b57f9252c" absoluteBounds="3.625, 4.125, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/BAIVIET" />
+      <nestedChildShapes>
+        <elementListCompartment Id="68e93231-c39e-430b-a15a-013958e628a8" absoluteBounds="3.64, 4.585, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(5.0625 : 3.47280110677083); (5.0625 : 4.125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Website_ThongtincaythuocnamDataContext/THUOC/THUOC_BAIVIET" />
+      <nodes>
+        <classShapeMoniker Id="6e95d786-2549-496d-8015-aa208a4e5e81" />
+        <classShapeMoniker Id="c8628ea2-c0f8-4d70-b6e1-ca9b57f9252c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(3.66375 : 3.3381982421875); (3.66375 : 4.125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Website_ThongtincaythuocnamDataContext/TAIKHOAN/TAIKHOAN_BAIVIET" />
+      <nodes>
+        <classShapeMoniker Id="f0c5aab2-fd14-473b-b89e-3da1ddba2769" />
+        <classShapeMoniker Id="c8628ea2-c0f8-4d70-b6e1-ca9b57f9252c" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="78d28e35-a7f4-4b75-87ae-78c76b452510" absoluteBounds="7.5, 1.25, 2, 1.3862939453125">
+      <DataClassMoniker Name="/Website_ThongtincaythuocnamDataContext/CONGDUNG" />
+      <nestedChildShapes>
+        <elementListCompartment Id="6b8323c1-881b-4342-931a-22fe0dc87ab4" absoluteBounds="7.515, 1.71, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(7.5 : 1.94314697265625); (6.375 : 1.94314697265625)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Website_ThongtincaythuocnamDataContext/CONGDUNG/CONGDUNG_THUOC" />
+      <nodes>
+        <classShapeMoniker Id="78d28e35-a7f4-4b75-87ae-78c76b452510" />
+        <classShapeMoniker Id="6e95d786-2549-496d-8015-aa208a4e5e81" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(8.5 : 1.25); (8.5 : 0.78125); (6 : 0.78125)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/Website_ThongtincaythuocnamDataContext/CONGDUNG/CONGDUNG_HDSD" />
+      <nodes>
+        <classShapeMoniker Id="78d28e35-a7f4-4b75-87ae-78c76b452510" />
+        <classShapeMoniker Id="60e2a28b-3fec-4989-afd3-f1f09e1b9d7e" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

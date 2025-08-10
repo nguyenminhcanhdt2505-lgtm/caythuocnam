@@ -1,0 +1,7 @@
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\obj\Debug\Website_Thongtincaythuocnam.csprojResolveAssemblyReference.cache
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\bin\Website_Thongtincaythuocnam.dll
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\bin\Website_Thongtincaythuocnam.pdb
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\bin\DataAccess.dll
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\bin\DataAccess.pdb
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\obj\Debug\Website_Thongtincaythuocnam.dll
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\Website_Thongtincaythuocnam\obj\Debug\Website_Thongtincaythuocnam.pdb

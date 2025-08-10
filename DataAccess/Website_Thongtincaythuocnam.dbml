@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="KETTHUMON_ASPX" Class="Website_ThongtincaythuocnamDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=MSI\SQLEXPRESS;Initial Catalog=KETTHUMON_ASPX;Integrated Security=True" SettingsObjectName="DataAccess.Properties.Settings" SettingsPropertyName="KETTHUMON_ASPXConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.THUOC" Member="THUOCs">
+    <Type Name="THUOC">
+      <Column Name="Macaythuoc" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Tencaythuoc" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="Tenkhoahoc" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Loaicaythuoc" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Congdung" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Bophandung" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Ngaythem" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Images" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Association Name="THUOC_BAIVIET" Member="BAIVIETs" ThisKey="Macaythuoc" OtherKey="Macaythuoc" Type="BAIVIET" />
+      <Association Name="PHANLOAI_THUOC" Member="PHANLOAI" ThisKey="Loaicaythuoc" OtherKey="Maloai" Type="PHANLOAI" IsForeignKey="true" />
+      <Association Name="CONGDUNG_THUOC" Member="CONGDUNG1" ThisKey="Congdung" OtherKey="Macongdung" Type="CONGDUNG" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TAIKHOAN" Member="TAIKHOANs">
+    <Type Name="TAIKHOAN">
+      <Column Name="Matk" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Username" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Password" Type="System.String" DbType="NVarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Role" Type="System.String" DbType="NVarChar(20) NOT NULL" CanBeNull="false" />
+      <Column Name="CreatedDate" Type="System.DateTime" DbType="DateTime NOT NULL" CanBeNull="false" />
+      <Column Name="LastLogin" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="TAIKHOAN_BAIVIET" Member="BAIVIETs" ThisKey="Matk" OtherKey="Matk" Type="BAIVIET" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PHANLOAI" Member="PHANLOAIs">
+    <Type Name="PHANLOAI">
+      <Column Name="Maloai" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TenLoaiCayThuoc" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="LoaiThuocNamChiTiet" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="MauSac" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="ViThuoc" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="TacDung" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="BacPham" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="BaoCheThuocChiTiet" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="DacTinhChiTiet" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="PHANLOAI_THUOC" Member="THUOCs" ThisKey="Maloai" OtherKey="Loaicaythuoc" Type="THUOC" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HDSD" Member="HDSDs">
+    <Type Name="HDSD">
+      <Column Name="Mahdsd" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Macongdung" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Noidung" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="CONGDUNG_HDSD" Member="CONGDUNG" ThisKey="Macongdung" OtherKey="Macongdung" Type="CONGDUNG" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.BAIVIET" Member="BAIVIETs">
+    <Type Name="BAIVIET">
+      <Column Name="Mabaiviet" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Tenbaiviet" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Noidung" Type="System.String" DbType="NVarChar(1000)" CanBeNull="true" />
+      <Column Name="Ngaydang" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Images" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="Matk" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Column Name="Macaythuoc" Type="System.Int32" DbType="Int NOT NULL" CanBeNull="false" />
+      <Association Name="THUOC_BAIVIET" Member="THUOC" ThisKey="Macaythuoc" OtherKey="Macaythuoc" Type="THUOC" IsForeignKey="true" />
+      <Association Name="TAIKHOAN_BAIVIET" Member="TAIKHOAN" ThisKey="Matk" OtherKey="Matk" Type="TAIKHOAN" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.CONGDUNG" Member="CONGDUNGs">
+    <Type Name="CONGDUNG">
+      <Column Name="Macongdung" Type="System.Int32" DbType="Int NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Tencongdung" Type="System.String" DbType="NVarChar(200) NOT NULL" CanBeNull="false" />
+      <Column Name="Mota" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="CONGDUNG_THUOC" Member="THUOCs" ThisKey="Macongdung" OtherKey="Congdung" Type="THUOC" />
+      <Association Name="CONGDUNG_HDSD" Member="HDSDs" ThisKey="Macongdung" OtherKey="Macongdung" Type="HDSD" />
+    </Type>
+  </Table>
+</Database>

@@ -1,0 +1,214 @@
+﻿
+/* Reset */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Toàn trang */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f7fdf8;
+    color: #333;
+}
+
+/* Header Flex: Logo, Info, Menu ngang hàng */
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    background-color: #eaf7ec;
+}
+
+.logo {
+    flex: 1;
+    text-align: left;
+}
+
+.logo img {
+    height: 80px;
+    width: auto;
+}
+
+/* Contact info: giữa */
+.contact-info {
+    flex: 2;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* Menu tài khoản: bên phải */
+.accountMenu {
+    flex: 1;
+    text-align: right;
+    font-size: 14px;
+}
+
+
+.accountMenu a {
+    margin-left: 10px;
+    text-decoration: none;
+    color: #2d572c;
+    font-weight: bold;
+}
+
+.accountMenu a:hover {
+    text-decoration: underline;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Container chính */
+.container {
+    width: 100%;
+    max-width: 100%;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+
+h1, h2 {
+    text-align: center;
+    margin-bottom:20px;
+    color: #2d572c;
+   
+}
+
+
+.event {
+    display: flex;
+    align-items: center;
+    padding: 10px 40px;
+    background-color: #f0f0f0;
+}
+
+/* Đưa phần tìm kiếm về bên phải */
+.search-container {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Các nút link */
+.event a {
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+/* Input */
+.search-input {
+    padding: 8px;
+    border: 2px solid #007bff;
+    border-radius: 6px;
+    width: 500px;
+}
+
+/* Nút tìm */
+.search-btn {
+    padding: 8px 16px;
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Bảng dữ liệu không viền */
+.grid {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.grid th, .grid td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.grid th {
+    background-color: #e0f2e6;
+    color: #2d572c;
+}
+
+.grid tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.grid img {
+    height: 80px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+/* Phần nhận xét */
+.comment-section {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #f4fbf5;
+    border-radius: 8px;
+
+}
+
+.comment-box {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: vertical;
+    margin-bottom: 10px;
+}
+
+.comment-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    background-color: #2d572c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto; /* Căn giữa theo chiều ngang */
+}
+
+.comment-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    background-color: #2d572c;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto; /* Căn giữa theo chiều ngang */
+}
+
+
+.comment-btn:hover {
+    background-color: #1e3e1e;
+}
+
+.comment-item {
+    margin-top: 15px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 10px;
+}

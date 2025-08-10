@@ -1,0 +1,274 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{54E62B5A-206C-45A0-BA41-FD73675F26B9}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Website_Thongtincaythuocnam</RootNamespace>
+    <AssemblyName>Website_Thongtincaythuocnam</AssemblyName>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Acctack\Acctack_CSRF.aspx" />
+    <Content Include="Acctack\act_CSRF.css" />
+    <Content Include="Acctack\Clickjacking_GET.aspx" />
+    <Content Include="Acctack\Clickjacking_POST.aspx" />
+    <Content Include="admBaiviet.aspx" />
+    <Content Include="admBinhluan.aspx" />
+    <Content Include="admCaythuoc.aspx" />
+    <Content Include="Admin.aspx" />
+    <Content Include="Baiviet\bachhoaxa.jpg" />
+    <Content Include="Baiviet\cayoi.jpg" />
+    <Content Include="Baiviet\chanchim.jpg" />
+    <Content Include="Baiviet\coixay.jpg" />
+    <Content Include="Baiviet\comantrau.jpg" />
+    <Content Include="Baiviet\coxuoc.jpg" />
+    <Content Include="Baiviet\danhdanh.jpg" />
+    <Content Include="Baiviet\dialien.jpg" />
+    <Content Include="Baiviet\dinhlang.jpg" />
+    <Content Include="Baiviet\donlado.jpg" />
+    <Content Include="Baiviet\duacan.jpg" />
+    <Content Include="Baiviet\etia.jpg" />
+    <Content Include="Baiviet\gung.jpg" />
+    <Content Include="Baiviet\hungchanh.jpg" />
+    <Content Include="Baiviet\ngaicuu.jpg" />
+    <Content Include="Baiviet\sa.jpg" />
+    <Content Include="Baiviet\tracbachdiep.jpg" />
+    <Content Include="Baiviet\trinhnuhoangcung.jpg" />
+    <Content Include="Baiviet\vusuadat.jpg" />
+    <Content Include="Baiviet\xacan.jpg" />
+    <Content Include="css\adm.css" />
+    <Content Include="css\admBinhluan.css" />
+    <Content Include="Images\bachhoaxa.jpg" />
+    <Content Include="Images\cayoi.jpg" />
+    <Content Include="Images\chanchim.jpg" />
+    <Content Include="Images\coixay.jpg" />
+    <Content Include="Images\comantrau.jpg" />
+    <Content Include="Images\coxuoc.jpg" />
+    <Content Include="Images\danhdanh.jpg" />
+    <Content Include="Images\dialien.jpg" />
+    <Content Include="Images\dinhlang.jpg" />
+    <Content Include="Images\donlado.jpg" />
+    <Content Include="Images\duacan.jpg" />
+    <Content Include="Images\etia.jpg" />
+    <Content Include="Images\gung.jpg" />
+    <Content Include="Images\hungchanh.jpg" />
+    <Content Include="Images\ngaicuu.jpg" />
+    <Content Include="Images\sa.jpg" />
+    <Content Include="Images\tracbachdiep.jpg" />
+    <Content Include="Images\trinhnuhoangcung.jpg" />
+    <Content Include="Images\vusuadat.jpg" />
+    <Content Include="Images\xacan.jpg" />
+    <Content Include="Login.aspx" />
+    <Content Include="Baiviet.aspx" />
+    <Content Include="css\Index.css" />
+    <Content Include="css\Login.css" />
+    <Content Include="css\Register.css" />
+    <Content Include="css\Admin.css" />
+    <Content Include="EditPassword.aspx" />
+    <Content Include="icon\icon.png" />
+    <Content Include="Index.aspx" />
+    <Content Include="Register.aspx" />
+    <Content Include="Taikhoan.aspx" />
+    <Content Include="Test_DOM_XSS.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Acctack\Acctack_CSRF.aspx.cs">
+      <DependentUpon>Acctack_CSRF.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Acctack\Acctack_CSRF.aspx.designer.cs">
+      <DependentUpon>Acctack_CSRF.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Acctack\Clickjacking_GET.aspx.cs">
+      <DependentUpon>Clickjacking_GET.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Acctack\Clickjacking_GET.aspx.designer.cs">
+      <DependentUpon>Clickjacking_GET.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Acctack\Clickjacking_POST.aspx.cs">
+      <DependentUpon>Clickjacking_POST.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Acctack\Clickjacking_POST.aspx.designer.cs">
+      <DependentUpon>Clickjacking_POST.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admBaiviet.aspx.cs">
+      <DependentUpon>admBaiviet.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admBaiviet.aspx.designer.cs">
+      <DependentUpon>admBaiviet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admBinhluan.aspx.cs">
+      <DependentUpon>admBinhluan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admBinhluan.aspx.designer.cs">
+      <DependentUpon>admBinhluan.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="admCaythuoc.aspx.cs">
+      <DependentUpon>admCaythuoc.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="admCaythuoc.aspx.designer.cs">
+      <DependentUpon>admCaythuoc.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Admin.aspx.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Admin.aspx.designer.cs">
+      <DependentUpon>Admin.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Baiviet.aspx.cs">
+      <DependentUpon>Baiviet.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Baiviet.aspx.designer.cs">
+      <DependentUpon>Baiviet.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EditPassword.aspx.cs">
+      <DependentUpon>EditPassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EditPassword.aspx.designer.cs">
+      <DependentUpon>EditPassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Index.aspx.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Index.aspx.designer.cs">
+      <DependentUpon>Index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Taikhoan.aspx.cs">
+      <DependentUpon>Taikhoan.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Taikhoan.aspx.designer.cs">
+      <DependentUpon>Taikhoan.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Test_DOM_XSS.aspx.cs">
+      <DependentUpon>Test_DOM_XSS.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Test_DOM_XSS.aspx.designer.cs">
+      <DependentUpon>Test_DOM_XSS.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="..\DataAccess\DataAccess.csproj">
+      <Project>{54df5ff5-a2d5-4672-8231-d3cb059bb1c0}</Project>
+      <Name>DataAccess</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>0</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:51219/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

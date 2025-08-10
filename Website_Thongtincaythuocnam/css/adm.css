@@ -1,0 +1,139 @@
+﻿/* Khung nội dung form */
+.formadm {
+    width: 100%;
+    padding: 30px;
+    box-sizing: border-box;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+  
+    justify-content: center; /* căn giữa ngang */
+    align-items: center;      /* căn giữa dọc */
+}
+
+
+/* Tiêu đề */
+.formadm h2 {
+     font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+    border-left: 6px solid #007b5e;
+    padding-left: 10px;
+
+}
+.form-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;         /* căn giữa theo chiều ngang */
+    justify-content: center;     /* căn giữa theo chiều dọc nếu có chiều cao */
+    margin: 20px;
+    padding:20px;
+    background-color: #49c86c;
+}
+
+
+/* Ô nhập và dropdown */
+.formadm input[type="text"],
+.formadm select,
+.formadm textarea,
+.formadm .aspNetDisabled {
+    width: 100%;
+    max-width: 500px;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+/* Upload file */
+.formadm input[type="file"] {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* Hình ảnh */
+.formadm img {
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+/* Nút hành động */
+.formadm input[type="submit"],
+.formadm input[type="button"],
+.formadm button {
+    padding: 10px 20px;
+    margin: 8px 0;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #007b5e;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.formadm input[type="submit"]:hover,
+.formadm input[type="button"]:hover,
+.formadm button:hover {
+    background-color: #005f47;
+}
+
+/* Bảng GridView */
+.formadm .aspNetGridView {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.formadm .aspNetGridView th,
+.formadm .aspNetGridView td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+
+
+/* Phần tiêu đề + quay lại */
+/* Container giữ nút */
+#return {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Nút trở về */
+.btn-return {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 2px solid #007b5e;
+    border-radius: 30px;
+    color: #007b5e;
+    background-color: transparent;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover: nền đậm hơn */
+.btn-return:hover {
+    background-color: #007b5e;
+    color: white;
+    text-decoration: none;
+}
+
+
+/* Tiêu đề */
+.header {
+    background-color: #007b5e;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}

@@ -1,0 +1,5 @@
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\DataAccess\bin\Debug\DataAccess.dll.config
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\DataAccess\bin\Debug\DataAccess.dll
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\DataAccess\bin\Debug\DataAccess.pdb
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\DataAccess\obj\Debug\DataAccess.dll
+C:\Users\PC\Documents\Bảo mật website\Website_Thongtincaythuocnam\DataAccess\obj\Debug\DataAccess.pdb
